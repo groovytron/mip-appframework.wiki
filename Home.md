@@ -16,7 +16,7 @@ All information relative to the project (implementation and conception details, 
 
 ### Other embedding technologies
 
-* [<iframe> HTML tag](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
+* [`<iframe>` HTML tag](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
 
 ### Jupyter Docker integration
 
