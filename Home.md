@@ -14,6 +14,10 @@ All information relative to the project (implementation and conception details, 
 * [Jupyter kernel gateway documentation](http://jupyter-kernel-gateway.readthedocs.io/en/latest/)
 * [Course on Docker](https://www.katacoda.com/courses/docker)
 
+## General integration
+
+* [https://www.innoq.com/blog/st/2014/11/web-based-frontend-integration/](https://www.innoq.com/blog/st/2014/11/web-based-frontend-integration/)
+
 ### Other embedding technologies
 
 * [`<iframe>` HTML tag](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
