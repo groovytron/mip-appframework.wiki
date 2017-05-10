@@ -17,6 +17,7 @@ All information relative to the project (implementation and conception details, 
 ## Mesos/Marathon
 
 * [Mesos/Matathon course from Mesosphere Community](https://open.mesosphere.com/advanced-course/)
+* [Build your own Mesos/Marathon cluster](https://www.digitalocean.com/community/tutorials/how-to-configure-a-production-ready-mesosphere-cluster-on-ubuntu-14-04)
 
 ### Other embedding technologies
 
