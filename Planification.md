@@ -27,7 +27,7 @@ Planification compliquée sans CC.
 
 ### Semaine 3
 
-* Fork de la stack existante du CHUV et mise en place de Vamp dans celle-ci.
+* Fork de la [stack existante du CHUV](https://github.com/HBPMedical/mip-microservices-infrastructure/blob/master/docs/installation/mip-local.md) et mise en place de Vamp dans celle-ci.
 
 ### Semaine 4
 
