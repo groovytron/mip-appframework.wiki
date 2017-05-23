@@ -11,13 +11,13 @@ Planification compliquée sans CC.
 
 ## Phase 2 (à 100%)
 
-### Semaine 1 (22 mai 2017)
+### Semaine 1 (21 mai 2017)
 
 * Terminer la mise en place d'une stack Mesos/Marathon
   * Deux clusters (master et slave) avec des applications qui fonctionnent dessus.
 * Documenter les résultats
 
-### Semaine 2 (29 mai)
+### Semaine 2 (28 mai)
 
 * Mise en place de l'outil [Vamp](http://vamp.io/) dans la stack mise en place.
   * Installation de Vamp
@@ -25,20 +25,20 @@ Planification compliquée sans CC.
   * Test de load-balancing conditionnel? A voir.
   * Des personnalisation de Vamp sont-elles nécessaires pour résoudre la problématique?
 
-### Semaine 3
+### Semaine 3 (4 juin)
 
 * Fork de la [stack existante du CHUV](https://github.com/HBPMedical/mip-microservices-infrastructure/blob/master/docs/installation/mip-local.md) et mise en place de Vamp dans celle-ci.
 
-### Semaine 4
+### Semaine 4 (11 juin)
 
-### Semaine 5
+### Semaine 5 (18 juin)
 
-### Semaine 6
+### Semaine 6 (25 juin)
 
-### Semaine 7
+### Semaine 7 (2 juillet)
 
-### Semaine 8
+### Semaine 8 (9 juillet)
 
-### Semaine 9
+### Semaine 9 (16 juillet)
 
-### Semaine 10
+### Semaine 10 (23 juillet)
