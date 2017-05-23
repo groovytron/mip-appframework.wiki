@@ -18,6 +18,7 @@ All information relative to the project (implementation and conception details, 
 
 * [Mesos/Matathon course from Mesosphere Community](https://open.mesosphere.com/advanced-course/)
 * [Build your own Mesos/Marathon cluster](https://www.digitalocean.com/community/tutorials/how-to-configure-a-production-ready-mesosphere-cluster-on-ubuntu-14-04)
+* [Mesos Marathon Setup on RHEL7](https://github.com/debianmaster/Notes/wiki/Mesos---marathon---Docker-cluster-setup-on-RHEL-7-with-three-masters)
 
 ### Other embedding technologies
 
